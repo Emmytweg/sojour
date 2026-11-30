@@ -1,0 +1,62 @@
+.era-top-actions {
+  position: fixed;
+  top: 1.75rem;
+  right: 2.5rem;
+  z-index: 95;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.7rem;
+  color: var(--era-light);
+  transition: color 0.45s ease;
+}
+
+.era-top-actions.is-dark-ink {
+  color: var(--era-ink);
+}
+
+.era-primary-action {
+  text-align: right;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid currentColor;
+  transition: opacity 0.3s ease;
+}
+
+.era-primary-action:hover {
+  opacity: 0.72;
+}
+
+.era-secondary-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+}
+
+.era-secondary-actions button,
+.era-secondary-actions a {
+  font-size: 0.5625rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.82;
+  transition: opacity 0.3s ease;
+}
+
+.era-secondary-actions button:hover,
+.era-secondary-actions a:hover {
+  opacity: 1;
+}
+
+@media (max-width: 900px) {
+  .era-top-actions {
+    top: 1.25rem;
+    right: 1.25rem;
+  }
+}

@@ -1,0 +1,194 @@
+.era-concept-stage {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--era-ivory);
+  color: var(--era-ink);
+  overflow: hidden;
+}
+
+.era-concept-track {
+  display: flex;
+  width: 300vw;
+  height: 100%;
+  will-change: transform;
+}
+
+.era-concept-panel {
+  width: 100vw;
+  height: 100%;
+  position: relative;
+  padding: 4rem 4.5rem 4rem calc(var(--rail-width) + 3rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Panel 1: Centered Manifesto Statement (Exact ERA Frame 00:20) */
+.era-manifesto-box {
+  max-width: 780px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.era-manifesto-heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.65vw, 3.35rem);
+  font-weight: 400;
+  line-height: 1.08;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  margin: 1.5rem 0 2rem;
+}
+
+.era-manifesto-body {
+  font-size: 0.78rem;
+  line-height: 1.75;
+  color: var(--era-ink-muted);
+  max-width: 38ch;
+  margin-bottom: 1.75rem;
+}
+
+/* Panel 2: NEW GOLDEN COAST + Vertical Terrace Frame (Exact ERA Frame 00:21–00:22) */
+.era-golden-grid {
+  width: 100%;
+  max-width: 1180px;
+  display: grid;
+  grid-template-columns: 1fr 420px 1fr;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.era-golden-stack {
+  font-family: var(--font-display);
+  font-size: clamp(3.4rem, 6.4vw, 6.2rem);
+  font-weight: 400;
+  line-height: 0.92;
+  text-transform: uppercase;
+  text-align: right;
+}
+
+.era-golden-frame {
+  width: 100%;
+  height: 74vh;
+  max-height: 620px;
+  overflow: hidden;
+  background-color: var(--era-ivory-alt);
+}
+
+.era-golden-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.era-golden-side-note {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  max-width: 24ch;
+}
+
+.era-golden-side-note p {
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  color: var(--era-ink-muted);
+}
+
+/* Panel 3: THE COAST IS YOURS THIS YEAR + Scrubbed SVG Coastline Path (Exact ERA Frame 00:23–00:24) */
+.era-coast-panel {
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 6rem;
+  padding-bottom: 4.5rem;
+}
+
+.era-coast-headline {
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 5.4vw, 5rem);
+  font-weight: 400;
+  line-height: 0.96;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.era-coast-headline .era-script-inline {
+  font-family: var(--font-script);
+  text-transform: none;
+  font-size: 1.25em;
+  display: block;
+  line-height: 0.65;
+  margin: 0.05em 0;
+  color: var(--era-ink);
+}
+
+.era-route-wrap {
+  width: 100%;
+  max-width: 1120px;
+  position: relative;
+  margin-top: 1rem;
+}
+
+.era-route-svg {
+  width: 100%;
+  height: 110px;
+  overflow: visible;
+}
+
+.era-route-stops {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+  margin-top: 0.75rem;
+  text-align: center;
+}
+
+.era-route-stop strong {
+  display: block;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.era-route-stop span {
+  font-size: 0.5625rem;
+  letter-spacing: 0.16em;
+  color: var(--era-ink-muted);
+  text-transform: uppercase;
+}
+
+/* Decorative Botanical Corner Accent (Subtle SVG Bougainvillea Silhouette Parallax) */
+.era-botanical-accent {
+  position: absolute;
+  top: -20px;
+  left: calc(var(--rail-width) - 10px);
+  width: 260px;
+  height: 260px;
+  pointer-events: none;
+  opacity: 0.14;
+  z-index: 1;
+}
+
+@media (max-width: 900px) {
+  .era-concept-panel {
+    padding: 4rem 1.5rem;
+  }
+  .era-golden-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .era-golden-stack {
+    text-align: center;
+    font-size: 3rem;
+  }
+  .era-golden-frame {
+    height: 44vh;
+  }
+  .era-route-stops {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

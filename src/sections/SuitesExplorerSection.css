@@ -1,0 +1,206 @@
+.era-suites-section {
+  background-color: var(--era-sky);
+  color: var(--era-ink);
+  padding: 7rem 4.5rem 6rem calc(var(--rail-width) + 3rem);
+}
+
+.era-suites-top-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.25rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(28, 26, 27, 0.14);
+}
+
+.era-suite-selector-btn {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 2rem);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.42;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid transparent;
+  transition: opacity 0.35s ease, border-color 0.35s ease;
+}
+
+.era-suite-selector-btn.is-active {
+  opacity: 1;
+  border-bottom-color: var(--era-ink);
+}
+
+/* Exact ERA Frame 00:26 3-Column Asymmetric Suite Inspector */
+.era-suite-inspector {
+  max-width: 1160px;
+  margin: 4rem auto 0;
+  display: grid;
+  grid-template-columns: 0.7fr 1.15fr 0.85fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+.era-suite-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.era-stat-block span {
+  display: block;
+  font-size: 0.5625rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  opacity: 0.65;
+  margin-bottom: 0.35rem;
+}
+
+.era-stat-block strong {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.85rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.era-suite-main-frame {
+  width: 100%;
+  aspect-ratio: 4 / 4.4;
+  overflow: hidden;
+  background-color: var(--era-sky-muted);
+  position: relative;
+}
+
+.era-suite-main-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.era-suite-room-pills {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  right: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.era-room-pill {
+  background: rgba(246, 244, 239, 0.92);
+  color: var(--era-ink);
+  padding: 0.45rem 0.85rem;
+  font-size: 0.5625rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.72;
+  transition: opacity 0.25s ease, background-color 0.25s ease;
+}
+
+.era-room-pill.is-active,
+.era-room-pill:hover {
+  opacity: 1;
+  background: #FFFFFF;
+}
+
+.era-suite-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.era-suite-details p {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: var(--era-ink-muted);
+  max-width: 30ch;
+}
+
+.era-outline-box-btn {
+  padding: 0.85rem 1.35rem;
+  border: 1px solid var(--era-ink);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.era-outline-box-btn:hover {
+  background-color: var(--era-ink);
+  color: var(--era-ivory);
+}
+
+/* Exact ERA Frame 00:27 Centered Editorial Statement */
+.era-suites-statement {
+  max-width: 820px;
+  margin: 7.5rem auto 0;
+  text-align: center;
+}
+
+.era-suites-statement h3 {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 3.8vw, 3.45rem);
+  font-weight: 400;
+  line-height: 1.08;
+  text-transform: uppercase;
+  margin-top: 1.5rem;
+}
+
+/* Exact ERA Frame 00:28 Twilight Pool Panorama + Right-Aligned Amenities */
+.era-twilight-showcase {
+  position: relative;
+  width: 100%;
+  height: 88vh;
+  min-height: 580px;
+  overflow: hidden;
+  background-color: #0E1B24;
+}
+
+.era-twilight-showcase img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.68) contrast(1.08);
+}
+
+.era-twilight-amenities {
+  position: absolute;
+  top: 22%;
+  right: 12%;
+  text-align: left;
+  color: var(--era-light);
+}
+
+.era-twilight-amenities ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.95rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .era-suites-section {
+    padding: 5rem 1.5rem 4rem;
+  }
+  .era-suite-inspector {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .era-suite-stats {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .era-twilight-amenities {
+    right: 1.5rem;
+    left: 1.5rem;
+  }
+}

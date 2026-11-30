@@ -1,0 +1,112 @@
+.era-reallife-wipe {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-color: #1A252E;
+  overflow: hidden;
+}
+
+.era-reallife-underlay {
+  position: absolute;
+  inset: 0;
+}
+
+.era-reallife-underlay img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.75);
+}
+
+/* Rising Powder-Blue Dome (#C6D8E4) — Exact ERA Residence Frame 00:16–00:17 */
+.era-reallife-dome {
+  position: absolute;
+  inset: 0;
+  background-color: var(--era-sky);
+  color: var(--era-ink);
+  clip-path: circle(0% at 50% 100%);
+  -webkit-clip-path: circle(0% at 50% 100%);
+  will-change: clip-path;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.era-arc-svg {
+  width: min(760px, 90vw);
+  height: 140px;
+  overflow: visible;
+  margin-bottom: -1.5rem;
+}
+
+.era-reallife-sub {
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  text-align: center;
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+  opacity: 0.78;
+}
+
+.era-reallife-giant {
+  font-family: var(--font-display);
+  font-size: clamp(4.2rem, 12.5vw, 11.5rem);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  text-align: center;
+  perspective: 900px;
+}
+
+.era-reallife-giant .era-char-inner {
+  transform-origin: 50% 100%;
+}
+
+/* Full-Bleed Sunlit Limestone Architecture Frame (Exact ERA Frame 00:18) */
+.era-lodge-panorama {
+  position: relative;
+  width: 100%;
+  height: 92vh;
+  min-height: 600px;
+  overflow: hidden;
+  background-color: var(--era-sky);
+}
+
+.era-lodge-panorama img {
+  width: 100%;
+  height: 115%;
+  object-fit: cover;
+  will-change: transform;
+}
+
+.era-lodge-panorama-caption {
+  position: absolute;
+  bottom: 2.5rem;
+  left: calc(var(--rail-width) + 2.5rem);
+  background: rgba(246, 244, 239, 0.92);
+  backdrop-filter: blur(8px);
+  color: var(--era-ink);
+  padding: 1rem 1.4rem;
+  max-width: 340px;
+}
+
+.era-lodge-panorama-caption p {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-style: italic;
+  line-height: 1.25;
+  margin-top: 0.35rem;
+}
+
+@media (max-width: 900px) {
+  .era-lodge-panorama-caption {
+    left: 1.5rem;
+    right: 1.5rem;
+    max-width: none;
+  }
+}

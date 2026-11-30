@@ -1,0 +1,158 @@
+.era-arch-stage {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--era-ivory);
+  color: var(--era-ink);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Two Offset Photo Halves that Stitch Seamlessly Together (Exact ERA Frame 00:34 -> 00:35 -> 00:36) */
+.era-arch-stitch-wrap {
+  position: relative;
+  width: 62vw;
+  max-width: 880px;
+  height: 66vh;
+  max-height: 580px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  will-change: width, height, gap;
+}
+
+.era-arch-half {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  will-change: transform;
+}
+
+.era-arch-half img {
+  position: absolute;
+  top: 0;
+  width: 200%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+}
+
+.era-arch-half.left img {
+  left: 0;
+}
+
+.era-arch-half.right img {
+  right: 0;
+}
+
+.era-arch-dark-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(18, 34, 48, 0.34) 0%,
+    rgba(18, 34, 48, 0.12) 45%,
+    rgba(18, 34, 48, 0.56) 100%
+  );
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Monumental Edge-to-Edge Serif Title: ARCHITECTURE (Exact ERA Frame 00:36) */
+.era-arch-monumental {
+  position: absolute;
+  top: 9%;
+  left: 0;
+  right: 0;
+  z-index: 4;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 11.6vw, 11.2rem);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+/* Overlay Statement & Circular CTA (Exact ERA Frame 00:37) */
+.era-arch-editorial-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  padding: 0 5.5rem 0 calc(var(--rail-width) + 4rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #FFFFFF;
+  pointer-events: none;
+}
+
+.era-arch-editorial-overlay > * {
+  pointer-events: auto;
+}
+
+.era-arch-editorial-text {
+  max-width: 480px;
+}
+
+.era-arch-editorial-text h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.3vw, 2.1rem);
+  font-weight: 400;
+  line-height: 1.15;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.era-arch-editorial-text p {
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+/* Ivory Season / Retreat Milestone Interlude (Exact ERA Frame 00:38) */
+.era-milestone-band {
+  background-color: var(--era-ivory);
+  color: var(--era-ink);
+  padding: 7rem 3rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.era-milestone-stack {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 5.2vw, 4.8rem);
+  font-weight: 400;
+  line-height: 0.96;
+  text-transform: uppercase;
+}
+
+.era-milestone-script {
+  font-family: var(--font-script);
+  font-size: clamp(3rem, 6vw, 5.4rem);
+  line-height: 0.75;
+  margin-top: 0.1em;
+}
+
+@media (max-width: 900px) {
+  .era-arch-stitch-wrap {
+    width: 90vw;
+    height: 55vh;
+  }
+  .era-arch-editorial-overlay {
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 2rem 1.5rem 3rem;
+  }
+}

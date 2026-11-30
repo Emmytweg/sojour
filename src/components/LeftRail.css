@@ -1,0 +1,98 @@
+.era-left-rail {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: var(--rail-width);
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.75rem 0 2.25rem;
+  pointer-events: none;
+  color: var(--era-light);
+  transition: color 0.45s ease;
+}
+
+.era-left-rail.is-dark-ink {
+  color: var(--era-ink);
+}
+
+.era-seal-wrap {
+  width: 64px;
+  height: 64px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.era-seal-svg {
+  width: 100%;
+  height: 100%;
+  will-change: transform;
+}
+
+.era-seal-center {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.era-rail-track {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.era-rail-line {
+  width: 1px;
+  height: 130px;
+  background: currentColor;
+  opacity: 0.22;
+  position: relative;
+  overflow: hidden;
+}
+
+.era-rail-line-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  background: currentColor;
+  transform-origin: top center;
+  transform: scaleY(0);
+}
+
+.era-rail-percent {
+  font-size: 0.5625rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.78;
+}
+
+.era-rail-scroll-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 0.55rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  opacity: 0.68;
+}
+
+@media (max-width: 900px) {
+  .era-left-rail {
+    display: none;
+  }
+}

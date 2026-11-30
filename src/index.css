@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  /* Exact ERA Residence Color System */
+  --era-plum: #280919;
+  --era-plum-deep: #1D0612;
+  --era-sky: #C6D8E4;
+  --era-sky-muted: #B6CBD9;
+  --era-ivory: #F6F4EF;
+  --era-ivory-alt: #ECE8DF;
+  --era-ink: #1C1A1B;
+  --era-ink-muted: rgba(28, 26, 27, 0.65);
+  --era-light: #F7F5F0;
+  --era-light-muted: rgba(247, 245, 240, 0.72);
+  --era-bougainvillea: #C81D77;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Pinyon Script', cursive;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Layout */
+  --rail-width: 68px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: var(--era-plum);
+  color: var(--era-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--era-plum);
+  overflow-x: hidden;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Masked Typography Reveal Helpers */
+.era-char-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+
+.era-char-inner {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Micro Editorial Eyebrow */
+.era-micro {
+  font-family: var(--font-sans);
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+
+/* Circular Outlined Action Ring (ERA Residence Signature CTA) */
+.era-circle-cta {
+  width: 136px;
+  height: 136px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.55;
+  position: relative;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.4s ease, color 0.4s ease;
+}
+
+.era-circle-cta::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  opacity: 0.25;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.era-circle-cta:hover {
+  transform: scale(1.06);
+  background-color: var(--era-ink);
+  color: var(--era-ivory);
+}
+
+.era-circle-cta.on-dark:hover {
+  background-color: var(--era-ivory);
+  color: var(--era-plum);
+}
+
+.era-circle-cta:hover::before {
+  transform: scale(0.92);
+}
+
+/* 4-Point Architectural Star Emblem */
+.era-star {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --rail-width: 0px;
+  }
+}
